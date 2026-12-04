@@ -1,9 +1,11 @@
 const cacheName = self.location.pathname
 const pages = [
 
-  "/devtoprod-hugo-blog/blog/20261204084010661/",
+  "/devtoprod-hugo-blog/blog/20261204215239615/",
   "/devtoprod-hugo-blog/",
   "/devtoprod-hugo-blog/posts/",
+  "/devtoprod-hugo-blog/blog/20261204215203603/",
+  "/devtoprod-hugo-blog/blog/20261204084010661/",
   "/devtoprod-hugo-blog/blog/20261204084014662/",
   "/devtoprod-hugo-blog/blog/20261202225335687/",
   "/devtoprod-hugo-blog/blog/20261203000830759/",
