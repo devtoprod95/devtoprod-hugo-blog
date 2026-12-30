@@ -3,6 +3,8 @@ const pages = [
 
   "/devtoprod-hugo-blog/",
   "/devtoprod-hugo-blog/posts/",
+  "/devtoprod-hugo-blog/blog/20261230160316168/",
+  "/devtoprod-hugo-blog/blog/20261230170600294/",
   "/devtoprod-hugo-blog/blog/20261230130230342/",
   "/devtoprod-hugo-blog/blog/20261230081050370/",
   "/devtoprod-hugo-blog/blog/20261230104509778/",
